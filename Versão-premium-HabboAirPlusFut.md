@@ -13,9 +13,9 @@ Desempenho: foram removidos os comandos com temporizadores, por exemplo, :fs, :b
 5. Ajuda: troca de dúvidas, dicas e sugestões com o desenvolvedor.
 6. Launcher discreto: não possui diferenças visuais do launcher Lilith.
 7. Comandos novos:
-:gb = está ativo e remove o balão verde dos amigos que te seguem durante o jogo, o que costuma ser uma grande falha.
-:sc = Impede de fazer faltas, o que permite usar diversos comandos.
-:fut = Atalho ativa playing, infostand e sc.
+* :gb = está ativo e remove o balão verde dos amigos que te seguem durante o jogo, o que costuma ser uma grande falha.
+* :sc = Impede de fazer faltas, o que permite usar diversos comandos.
+* :fut = Atalho ativa playing, infostand e sc.
 8. Aceito de sugestões.
 
 **Quando será necessário efetuar uma nova compra do launcher?**
