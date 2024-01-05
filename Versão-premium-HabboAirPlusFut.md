@@ -17,6 +17,7 @@ Desempenho: foram removidos os comandos com temporizadores, por exemplo, :fs, :b
 :sc = Impede de fazer faltas, o que permite usar diversos comandos.
 :fut = Atalho ativa playing, infostand e sc.
 8. Aceito de sugestões.
+
 **Quando será necessário efetuar uma nova compra do launcher?**
 Será necessário efetuar uma nova compra do Launcher caso o Habbo atualize para uma nova versão danificando a atual, e sua última compra tenha sido feita há mais de 30 dias.
 
