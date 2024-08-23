@@ -1,4 +1,4 @@
-Launcher Premium com comandos da versão lilith + :sc, :fut e :gb.
+Launcher Premium com comandos da versão lilith + :fut e melhoria de desempenho.
 **Preço: R$ 10,00.**
 
 Esse é um serviço para jogadores do futebol Habbo, visando melhorias na tecnologia usada para jogar e dando suporte para ter um bom desempenho no jogo.
@@ -6,7 +6,7 @@ Esse é um serviço para jogadores do futebol Habbo, visando melhorias na tecnol
 **Vantagens do Launcher:**
 1. Desempenho, comandos sem utilidade para o fut e com temporizador foram removidos.
 2. Desempenho, Remoção do balão verde quando um amigo segue
-2. Ativação por tecla do :fut 
+3. Ativação por tecla do comando :fut. Ao pressionar f1, ativa/desativa o :playing, :Sc(:nodc), :infostand. 
 
 
 **Quando será necessário efetuar uma nova compra do launcher?**
